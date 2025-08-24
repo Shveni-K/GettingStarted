@@ -1,1 +1,2 @@
 # GettingStarted
+print("Hello world")
